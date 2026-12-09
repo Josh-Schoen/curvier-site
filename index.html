@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curvier — turn any image into clean, editable vectors</title>
+  <meta name="description" content="Curvier is a Mac app, free to download with an open-source core, that traces pictures into layered vector artwork, gives you pro editing tools to finish them, and includes Loom, an AI agent that edits the drawing when you ask.">
+  <meta name="theme-color" content="#0b0d1a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:title" content="Curvier — pixels in, curves out">
+  <meta property="og:description" content="Trace any image into layered, editable vectors. Edit with pro tools or ask the built-in agent. Free to download; Pro for print, cutting and app exports.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Curvier home">
+        <img src="assets/icon.svg" alt="" width="30" height="30">
+        <span>Curvier</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#features">Features</a>
+        <a href="#loom">Loom</a>
+        <a href="#export">Export</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#open-source">Open source</a>
+      </nav>
+      <a class="btn btn-small" href="https://github.com/Josh-Schoen/curvier-site">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-copy">
+        <div class="hero-mark" aria-hidden="true"><img src="assets/mark.svg" alt="" width="551" height="555"></div>
+        <p class="tagline">Image to SVG · for Mac</p>
+        <h1>Pixels in.<br><span class="spectrum">Curves out.</span></h1>
+        <p class="lede">Curvier traces any picture into layered, editable vector artwork. Finish it with professional drawing tools, or just ask Loom, the built-in agent, to do it for you.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://github.com/Josh-Schoen/curvier-site/releases/latest/download/Curvier-mac.dmg"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M11.2 8.5c0-1.6 1.3-2.4 1.4-2.4-.8-1.1-1.9-1.3-2.3-1.3-1-.1-1.9.6-2.4.6-.5 0-1.3-.6-2.1-.6-1.1 0-2.1.6-2.6 1.6-1.1 1.9-.3 4.8.8 6.4.5.8 1.1 1.6 1.9 1.6.8 0 1-.5 2-.5s1.2.5 2 .5c.8 0 1.4-.8 1.9-1.6.6-.9.8-1.7.8-1.8 0 0-1.4-.6-1.4-2.5zM9.8 3.7c.4-.5.7-1.2.6-1.9-.6 0-1.3.4-1.8.9-.4.4-.7 1.1-.6 1.8.7.1 1.4-.3 1.8-.8z"/></svg> Download for Mac</a>
+          <a class="btn" href="https://github.com/Josh-Schoen/curvier-site">View on GitHub</a>
+        </div>
+        <p class="dl-meta">Free download · <a href="#pricing">Pro from $49 a year</a> · macOS 13 or later · Apple silicon and Intel · <a href="#install">How to install</a></p>
+      </div>
+      <div class="wrap">
+        <figure class="window hero-shot">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="assets/shot-design.jpg" width="2400" height="1500" alt="Curvier with a traced sunset illustration. The sun is selected, and the Design panel shows its size, fill colour from the traced palette, align tools and ten colour layers.">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Before / after -->
+    <section class="compare-section">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">See the difference</p>
+          <h2>From a flat picture to shapes you can actually edit</h2>
+          <p>Drop in a PNG, JPG, GIF, WebP, BMP or TIFF. Curvier finds its palette, follows every outline and fits smooth Bézier curves, one layer per colour. Zoom in as far as you like: there are no pixels left.</p>
+          <dl class="stats">
+            <div><dt>960 × 720</dt><dd>pixels in</dd></div>
+            <div><dt>37</dt><dd>shapes out</dd></div>
+            <div><dt>327</dt><dd>anchors to edit</dd></div>
+          </dl>
+          <p class="fine">The sample illustration traced with the Illustration preset, at 4× zoom.</p>
+        </div>
+        <div class="compare" style="--pos: 50%">
+          <div class="compare-layer">
+            <img class="zoom pixelated" src="assets/sunset.png" alt="">
+          </div>
+          <div class="compare-layer compare-after">
+            <img class="zoom" src="assets/sunset.svg" alt="">
+          </div>
+          <span class="compare-tag left">Original pixels</span>
+          <span class="compare-tag right">Curvier vectors</span>
+          <span class="compare-handle" aria-hidden="true"></span>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the original pixels with the traced vectors">
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="steps-section">
+      <div class="wrap">
+        <ol class="steps">
+          <li>
+            <span class="step-no">1</span>
+            <h3>Drop an image</h3>
+            <p>Drag it onto the window, paste it, or describe one and have an image model draw it for you.</p>
+          </li>
+          <li>
+            <span class="step-no">2</span>
+            <h3>Pick a preset</h3>
+            <p>Logo, Illustration, Photo, Sketch, Single line or Pixel art. Tune colours, smoothing and corners live.</p>
+          </li>
+          <li>
+            <span class="step-no">3</span>
+            <h3>Finish and export</h3>
+            <p>Edit anchors, recolour, animate, then export SVG, PDF, PNG, DXF, Lottie or a folder of app icons.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Everything in one app</p>
+          <h2>A tracer, a vector editor and an agent</h2>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18c3-9 6-12 8-12s4 4 8 12"/><circle cx="4" cy="18" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="20" cy="18" r="1.6"/></svg></div>
+            <h3>A tracer that keeps up</h3>
+            <p>Palette extraction in OKLab, speck removal, corner detection and Bézier fitting. Smooth blends become real linear or radial gradients, and <strong>Single line</strong> traces the middle of each stroke for plotters, engraving and embroidery.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19 15 5l4 4L9 19H5z"/><path d="M13 7l4 4"/></svg></div>
+            <h3>Real vector editing</h3>
+            <p>Pen, shapes, live text in any installed font, anchor and handle editing, Unite, Minus, Intersect, Exclude and Divide, groups, clipping masks, gradients, blend modes and a layers tree with drag to select.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v10H9l-5 4V6z"/><path d="M8 10h8M8 13h5"/></svg></div>
+            <h3>Loom, the agent</h3>
+            <p>Ask in plain words: recolour to a brand palette, add a drop shadow, make the letters pop in one after another. Loom sees the canvas and uses the same commands you do, and every change can be undone.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div>
+            <h3>Generate ideas</h3>
+            <p>Describe a picture and choose who draws it: Google Gemini, OpenAI image models, a local server, or the agent's own model drawing straight to SVG. Pick a result and it becomes vectors.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="11" height="11" rx="2"/><path d="M9 20h9a2 2 0 0 0 2-2V9"/></svg></div>
+            <h3>Live effects</h3>
+            <p>Shadows, highlights, shades and 3D extrusions that rebuild whenever their object changes. Offset outlines, warp into arcs and bulges, and merge colours without retracing.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 5v14l12-7L7 5z"/></svg></div>
+            <h3>Animation presets</h3>
+            <p>Fade, pop, slide, draw on, bounce, spin, wiggle, heartbeat and more, with delay, length, repeat and stagger. Export as animated SVG that plays in any browser, or as Lottie.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 7v4M7 7v2M11 7v4M15 7v2M19 7v4"/><path d="M5 15h14v4H5z"/></svg></div>
+            <h3>Real sizes</h3>
+            <p>Work in millimetres, inches with fractions, feet, points or pixels. Rulers, guides, a grid and smart guides that snap to other objects. Type any unit into any field: <code>3 1/2 in</code>, <code>300mm</code>, <code>5' 6"</code>.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 12h6M9 16h6M9 8h3"/></svg></div>
+            <h3>Print and cut</h3>
+            <p>Add a cut line around everything visible: a <code>CutContour</code> spot colour in PDF for Roland, Mimaki and Summa, millimetre SVG for Cricut and Silhouette, and DXF for lasers and CNC.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screens -->
+    <section class="screens-section">
+      <div class="wrap">
+        <div class="tabs" role="tablist" aria-label="Screenshots">
+          <button role="tab" id="tab-outline" aria-controls="panel-shots" aria-selected="true" data-shot="outline">Every path, clean</button>
+          <button role="tab" id="tab-trace" aria-controls="panel-shots" aria-selected="false" data-shot="trace">Trace controls</button>
+          <button role="tab" id="tab-design" aria-controls="panel-shots" aria-selected="false" data-shot="design">Design panel</button>
+        </div>
+        <figure class="window" id="panel-shots" role="tabpanel" aria-labelledby="tab-outline">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img id="shot" src="assets/shot-outline.jpg" width="2400" height="1500" loading="lazy" alt="Outline view of the traced sunset: every shape drawn as a thin line, showing how few anchors the curves need.">
+        </figure>
+        <p class="caption" id="shot-caption">Outline view (⌘Y) shows the paths underneath: long smooth curves, sharp corners where the picture has them, and nothing else.</p>
+      </div>
+    </section>
+
+    <!-- Loom -->
+    <section id="loom" class="loom-section">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Meet Loom</p>
+          <h2>Describe the change. Watch it happen.</h2>
+          <p>Loom is an agent that works inside the document. It looks at the canvas and the source image, plans the steps, and carries them out with the same tools as the menus, so you can see every change, adjust it and undo it.</p>
+          <ul class="checks">
+            <li>Runs on Claude, OpenAI models or a local Ollama model. Your key stays on your Mac, or in your Keychain.</li>
+            <li>Built-in skills for common jobs: drop shadows, sticker outlines, 3D extrudes, badge warps, print-and-cut prep, app icons.</li>
+            <li>Save what it did as a script and run it again on the next image.</li>
+            <li>The tracing engine is also an MCP server, so Claude Desktop, Claude Code and GitHub Copilot can trace images too.</li>
+          </ul>
+        </div>
+        <div class="chat" aria-label="An example conversation with Loom">
+          <p class="chat-label">Example</p>
+          <div class="msg me">Recolour this to our navy and coral, then make the logo pop in letter by letter.</div>
+          <div class="msg bot">
+            <p>Done. I mapped the 4 traced colours to your palette and animated the 7 letter shapes with a staggered Pop in.</p>
+            <ul class="tools">
+              <li><span>recolor</span> 4 colours → #0e1636, #f28b6b</li>
+              <li><span>animate_shapes</span> Pop in · stagger 0.08 s</li>
+            </ul>
+          </div>
+          <div class="msg me">Now export app icons and a favicon.</div>
+          <div class="msg bot">
+            <p>Saved 2 templates in one folder: an iPhone &amp; iPad <code>AppIcon.appiconset</code> and a favicon set with the <code>&lt;link&gt;</code> tags to paste.</p>
+            <ul class="tools">
+              <li><span>use_skill</span> app-icons-and-templates</li>
+              <li><span>export</span> templates · favicon, ios</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Export -->
+    <section id="export" class="export-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Export</p>
+          <h2>Every format. Every size.</h2>
+        </div>
+        <ul class="formats" aria-label="Export formats">
+          <li><b>SVG</b> layers, groups and masks kept</li>
+          <li><b>PNG</b> 1×, 2× or 4×</li>
+          <li><b>PDF <span class="pro-tag">Pro</span></b> print at real size</li>
+          <li><b>DXF <span class="pro-tag">Pro</span></b> for lasers and CNC</li>
+          <li><b>Lottie <span class="pro-tag">Pro</span></b> for web and apps</li>
+          <li><b>Templates <span class="pro-tag">Pro</span></b> icons and screens</li>
+        </ul>
+        <div class="split export-split">
+          <figure class="window">
+            <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="assets/shot-export.jpg" width="2400" height="1500" loading="lazy" alt="The Export dialog with Templates chosen: Favicon, iPhone and iPad app icon, iPhone screens and Social images ticked, each with a preview of the artwork on its own background.">
+          </figure>
+          <div>
+            <h3>App icons, favicons and store images <span class="pro-tag">Pro</span></h3>
+            <p>Tick the platforms you need and Curvier draws every size they ask for. It finds your artwork's background, stretches it edge to edge on every size, and fits the artwork inside the margin.</p>
+            <ul class="checks">
+              <li>Favicon: <code>.ico</code>, SVG, Apple touch and Android icons, manifest and the tags to paste</li>
+              <li>iPhone, iPad and Mac <code>AppIcon.appiconset</code>, ready to drag into Xcode</li>
+              <li>Android <code>mipmap</code> icons and the Play Store icon</li>
+              <li>App Store screen sizes, Open Graph, Instagram, YouTube, X and LinkedIn images</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section id="install" class="install-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Install</p>
+          <h2>Up and running in a minute</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-no">1</span>
+            <h3>Download</h3>
+            <p><a href="https://github.com/Josh-Schoen/curvier-site/releases/latest/download/Curvier-mac.dmg">Curvier-mac.dmg</a> (34 MB) runs natively on Apple silicon and Intel Macs with macOS 13 or later. Older versions are on the <a href="https://github.com/Josh-Schoen/curvier-site/releases">releases page</a>.</p>
+          </li>
+          <li>
+            <span class="step-no">2</span>
+            <h3>Drag to Applications</h3>
+            <p>Open the disk image and drag Curvier onto the Applications folder beside it.</p>
+          </li>
+          <li>
+            <span class="step-no">3</span>
+            <h3>Open it the first time</h3>
+            <p>Curvier is signed and notarised by Apple, so it opens like any other Mac app. macOS asks once to confirm it came from the internet.</p>
+          </li>
+        </ol>
+        <p class="caption">To use Loom, add a Claude or OpenAI key, or pick a local Ollama model, under Agent settings beside the chat.</p>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Pricing</p>
+          <h2>Free to trace. Pro when it's your work.</h2>
+          <p>Everything runs on your Mac. Nothing is uploaded, and there's no limit on how many images you trace.</p>
+        </div>
+        <div class="plans">
+          <article class="plan">
+            <h3>Free</h3>
+            <p class="price"><b>$0</b></p>
+            <p class="plan-note">For tracing, editing and sharing on screen.</p>
+            <ul class="checks">
+              <li>The full tracer, every preset, unlimited images</li>
+              <li>The vector editor, effects and animation</li>
+              <li>Loom, with your own Claude, OpenAI or Ollama model</li>
+              <li>SVG and PNG export</li>
+            </ul>
+            <a class="btn" href="https://github.com/Josh-Schoen/curvier-site/releases/latest/download/Curvier-mac.dmg">Download for Mac</a>
+          </article>
+          <article class="plan plan-pro">
+            <span class="plan-badge">Pro</span>
+            <h3>Curvier Pro</h3>
+            <p class="price"><b>$49</b> a year <span>or $5.99 a month</span></p>
+            <p class="plan-note">For files that go to a printer, a cutter or an app.</p>
+            <ul class="checks">
+              <li>Everything in Free</li>
+              <li>PDF at real size, with the CutContour spot colour</li>
+              <li>DXF for lasers, CNC and CAD</li>
+              <li>Cut lines for Cricut, Silhouette and print-and-cut</li>
+              <li>Lottie animation for websites and apps</li>
+              <li>App icon, favicon and store image sets in one click</li>
+            </ul>
+            <div class="ctas">
+              <a class="btn btn-primary" href="https://github.com/Josh-Schoen/curvier-site/releases/latest/download/Curvier-mac.dmg">Download and upgrade</a>
+            </div>
+            <p class="plan-note">Create your account and upgrade in Curvier: Help → Curvier Account. Payment is by Stripe.</p>
+          </article>
+        </div>
+        <p class="fine plans-fine">Cancel any time from your account. If you stop, you keep Pro in the version you have; subscribe again to get Pro in newer versions. Sign in on any of your Macs; Pro keeps working offline for up to 45 days between checks.</p>
+      </div>
+    </section>
+
+    <!-- Open source -->
+    <section id="open-source" class="oss-section">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Open source</p>
+          <h2>An open core</h2>
+          <p>The tracer, the editor and Loom are released under the <a href="https://github.com/Josh-Schoen/curvier/blob/main/LICENSE">Apache License 2.0</a>. Use them for personal or commercial work, read how the tracer works, and send improvements back.</p>
+          <p>The Pro exports are closed source and pay for Curvier's development. A build made from the open code has everything except Pro.</p>
+          <p>Built with Go and <a href="https://wails.io">Wails</a>, React, <a href="https://github.com/teradata-labs/loom">Loom</a> for the agent and Surfaces UI for the interface.</p>
+          <div class="ctas">
+            <a class="btn btn-primary" href="https://github.com/Josh-Schoen/curvier">View the source</a>
+            <a class="btn" href="https://github.com/Josh-Schoen/curvier-site/releases">All releases</a>
+            <a class="btn" href="https://github.com/Josh-Schoen/curvier-site/issues">Report an issue</a>
+          </div>
+        </div>
+        <div class="terminal" aria-label="Build from source">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<pre><code><span class="c"># Needs Go 1.26+, Node 22+ and the Wails v2 CLI</span>
+git clone https://github.com/Josh-Schoen/curvier.git
+cd curvier
+wails build -tags fts5
+open build/bin/Curvier.app</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="24" height="24"><span>Curvier</span></a>
+      <p>Open core under the Apache License 2.0 · Curvier Pro is commercial · <a href="https://github.com/Josh-Schoen/curvier-site">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Before and after: the range input sets where the vectors begin.
+    document.querySelectorAll(".compare").forEach((el) => {
+      const input = el.querySelector("input");
+      const update = () => el.style.setProperty("--pos", input.value + "%");
+      input.addEventListener("input", update);
+      update();
+    });
+
+    // Screenshot tabs.
+    const shots = {
+      outline: ["assets/shot-outline.jpg", "Outline view of the traced sunset: every shape drawn as a thin line, showing how few anchors the curves need.", "Outline view (⌘Y) shows the paths underneath: long smooth curves, sharp corners where the picture has them, and nothing else."],
+      trace: ["assets/shot-trace.jpg", "The Trace panel beside the traced sunset, with the source image, presets, colour mode, number of colours, single line and keep gradients switches.", "The Trace panel: presets, colour count, single line, gradients and background removal, all retraced live."],
+      design: ["assets/shot-design.jpg", "The sun selected in the traced sunset, with its size, fill and the palette in the Design panel.", "The Design panel: exact sizes in any unit, the traced palette as swatches, align, combine and transparency."],
+    };
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    const img = document.getElementById("shot");
+    const panel = document.getElementById("panel-shots");
+    const caption = document.getElementById("shot-caption");
+    const pick = (tab) => {
+      tabs.forEach((t) => { t.setAttribute("aria-selected", String(t === tab)); t.tabIndex = t === tab ? 0 : -1; });
+      const [src, alt, text] = shots[tab.dataset.shot];
+      img.src = src; img.alt = alt; caption.textContent = text;
+      panel.setAttribute("aria-labelledby", tab.id);
+    };
+    tabs.forEach((tab, i) => {
+      tab.tabIndex = i === 0 ? 0 : -1;
+      tab.addEventListener("click", () => pick(tab));
+      tab.addEventListener("keydown", (e) => {
+        const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        if (!d) return;
+        const next = tabs[(i + d + tabs.length) % tabs.length];
+        next.focus(); pick(next);
+      });
+    });
+  </script>
+</body>
+</html>

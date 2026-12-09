@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank you — Curvier Pro</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0d1a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <main class="thanks">
+    <div class="wrap thanks-inner">
+      <img src="assets/icon.svg" alt="" width="72" height="72">
+      <p class="eyebrow" id="kicker">Curvier Pro</p>
+      <h1 id="title">You're all set.</h1>
+      <p id="body">Go back to Curvier. Pro turns on as soon as the window is in front again; if it doesn't, open Help → Curvier Account.</p>
+      <p class="fine">A receipt is on its way to your email. Change your plan, card or cancel any time from Help → Curvier Account → Manage subscription.</p>
+    </div>
+  </main>
+  <script>
+    // Back from the customer portal rather than from checkout.
+    if (new URLSearchParams(location.search).has("portal")) {
+      document.getElementById("title").textContent = "Your subscription is saved.";
+      document.getElementById("body").textContent = "Go back to Curvier; it picks up the change when the window is in front again.";
+    }
+  </script>
+</body>
+</html>

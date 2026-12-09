@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <g id="L128z" data-name="Background">
+    <radialGradient id="g-s13z9" gradientUnits="userSpaceOnUse" cx="256" cy="230.4" r="384"><stop offset="0" stop-color="#2a2160"/><stop offset="0.6" stop-color="#141634"/><stop offset="1" stop-color="#0b0d1a"/></radialGradient>
+    <path d="M112 0L400 0C461.86 0 512 50.14 512 112L512 400C512 461.86 461.86 512 400 512L112 512C50.14 512 0 461.86 0 400L0 112C0 50.14 50.14 0 112 0Z" fill="url(#g-s13z9)"/>
+  </g>
+  <g id="L146u" data-name="Mark">
+    <linearGradient id="g-s15or" gradientUnits="userSpaceOnUse" x1="84" y1="256" x2="394.28" y2="256"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.3" stop-color="#6366f1"/><stop offset="0.55" stop-color="#a855f7"/><stop offset="0.78" stop-color="#ec4899"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+    <path d="M394.28 375.11C360.52 412.59 312.45 434 262 434C163.69 434 84 354.31 84 256C84 157.69 163.69 78 262 78C312.45 78 360.52 99.41 394.28 136.89L330.37 194.44C312.92 175.06 288.07 164 262 164C211.19 164 170 205.19 170 256C170 306.81 211.19 348 262 348C288.07 348 312.92 336.94 330.37 317.56L394.28 375.11Z" fill="url(#g-s15or)"/>
+  </g>
+</svg>
