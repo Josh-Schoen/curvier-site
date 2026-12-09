@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User guide — Curvier</title>
+  <meta name="description" content="How to trace images into vectors with Curvier, edit them, add effects and animation, use the agent, and export.">
+  <meta name="theme-color" content="#0b0d1a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <main class="doc">
+    <div class="wrap">
+      <a class="doc-top brand" href="/"><img src="assets/icon.svg" alt="" width="28" height="28"><span>Curvier</span></a>
+      <h1>User guide</h1>
+      <p>Curvier turns pictures into clean, editable vector shapes, then lets you refine, animate and export them. This guide walks through each part of the app. Features marked <span class="pro-tag">Pro</span> need Curvier Pro; everything else is free. For installing, accounts and billing, see <a href="help.html">Help</a>.</p>
+
+      <nav class="toc" aria-label="Contents">
+        <ol>
+          <li><a href="#start">Getting started</a></li>
+          <li><a href="#trace">Tracing</a></li>
+          <li><a href="#views">Looking at your trace</a></li>
+          <li><a href="#tools">Editing tools</a></li>
+          <li><a href="#design">The Design tab</a></li>
+          <li><a href="#effects">The Effects tab</a></li>
+          <li><a href="#animate">Animation</a></li>
+          <li><a href="#layers">Layers</a></li>
+          <li><a href="#agent">The agent</a></li>
+          <li><a href="#generate">Generate ideas</a></li>
+          <li><a href="#save">Saving and recovery</a></li>
+          <li><a href="#export">Exporting</a></li>
+          <li><a href="#keys">Keyboard shortcuts</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="start">1. Getting started</h2>
+      <p>Bring in a picture any of these ways, and Curvier traces it straight away:</p>
+      <ul>
+        <li>Drag it onto the window (or onto the agent panel).</li>
+        <li><strong>Open image</strong> in the top bar, or <kbd>⌘O</kbd>.</li>
+        <li>Paste it with <kbd>⌘V</kbd>.</li>
+        <li>Double-click it in Finder, or use <strong>Open With › Curvier</strong>.</li>
+        <li>Pick one of the examples on the start screen, or a recent file.</li>
+      </ul>
+      <p>Curvier traces PNG, JPG, GIF, WebP, BMP and TIFF images. It also opens Curvier projects (<code>.curv</code>) and SVG files, which open as editable shapes. Tracing happens on your Mac; your images aren't uploaded.</p>
+      <p>The window has four parts: the <strong>agent</strong> on the left, the <strong>tools</strong> next to it, the <strong>canvas</strong> in the middle and the <strong>inspector</strong> on the right, with its Trace, Design, Effects and Animate tabs and the Layers list below.</p>
+
+      <h2 id="trace">2. Tracing</h2>
+      <p>The <strong>Trace</strong> tab controls how the picture becomes shapes. Every change retraces live; each slider drag is one undo step.</p>
+
+      <h3>Presets</h3>
+      <p>Start with the preset closest to your picture, then fine-tune.</p>
+      <table>
+        <tr><th>Preset</th><th>Best for</th></tr>
+        <tr><td>Logo</td><td>Few flat colours, crisp corners</td></tr>
+        <tr><td>Illustration</td><td>A balanced palette and smooth curves</td></tr>
+        <tr><td>Photo</td><td>Many shades, with fine detail kept where the picture is busy</td></tr>
+        <tr><td>Photo · lighter</td><td>Many shades in a smaller file, with less fine detail</td></tr>
+        <tr><td>Photo · soft</td><td>Fewer shades, with smooth blends kept as gradients</td></tr>
+        <tr><td>Sketch</td><td>Black and white line art</td></tr>
+        <tr><td>Single line</td><td>One stroke down the middle of each line, for plotters, engraving and embroidery</td></tr>
+        <tr><td>Pixel art</td><td>Exact pixel outlines</td></tr>
+      </table>
+
+      <h3>Colour</h3>
+      <ul>
+        <li><strong>Colour / Gray / Black &amp; white</strong> sets the colour mode. Black &amp; white has a <strong>Threshold</strong>: pixels darker than it become black.</li>
+        <li><strong>Colours</strong> (2–64) is how many colours the palette gets.</li>
+        <li><strong>Single line</strong> follows the middle of each line as one stroke instead of outlining both edges.</li>
+        <li><strong>Keep gradients</strong> traces smooth blends as gradient fills instead of bands of flat colour.</li>
+        <li><strong>Remove background</strong> leaves out the colour that covers most of the border.</li>
+      </ul>
+
+      <h3>Paths</h3>
+      <table>
+        <tr><th>Control</th><th>What it does</th></tr>
+        <tr><td>Fill gaps</td><td>Dissolves thin rims and streaks between shapes. Raise it if outlines look doubled.</td></tr>
+        <tr><td>Merge like colours</td><td>Traces colours that look alike as one.</td></tr>
+        <tr><td>Smoothing</td><td>Irons out jagged, wobbly edges and cuts the number of anchors. Corners stay sharp.</td></tr>
+        <tr><td>Curve fit</td><td>How far curves may stray from the outline.</td></tr>
+        <tr><td>Corners</td><td>Turns sharper than this angle stay as corners.</td></tr>
+        <tr><td>Detail where busy</td><td>Keeps more detail where the picture is busy (colour and gray modes).</td></tr>
+        <tr><td>Remove specks</td><td>Drops regions smaller than this many pixels.</td></tr>
+        <tr><td>Soften</td><td>Blurs the picture a little before colours are reduced.</td></tr>
+        <tr><td>Resolution</td><td>The longest side, in pixels, that the trace works at.</td></tr>
+        <tr><td>Curves / Straight / Pixels</td><td>Whether outlines are smooth curves, straight lines or pixel steps.</td></tr>
+        <tr><td>Stacked / Cut out</td><td>Stacked lays shapes on top of each other (no gaps); Cut out makes them fit together like a jigsaw.</td></tr>
+      </table>
+
+      <h3>Palette</h3>
+      <p>The <strong>Palette</strong> section lists every colour with its share of the picture. Click a colour to select all its shapes; <kbd>⇧</kbd>- or <kbd>⌘</kbd>-click to pick several. With one picked you can change it or delete its shapes; with several, <strong>Merge</strong> them. <strong>Halve palette</strong> merges similar colours without retracing, and <strong>Lock</strong> keeps exactly these colours the next time you trace.</p>
+
+      <h2 id="views">3. Looking at your trace</h2>
+      <ul>
+        <li><strong>Vector</strong> shows the result; <strong>Outline</strong> (<kbd>⌘Y</kbd>) shows just the paths; <strong>Overlay</strong> lays the vectors over the source picture; <strong>Source</strong> shows the original.</li>
+        <li>Zoom with <kbd>⌘=</kbd> and <kbd>⌘−</kbd>, pinch, or <kbd>⌘</kbd>-scroll. <kbd>⌘0</kbd> fits the window, <kbd>⌘1</kbd> is actual size, <kbd>⌥⌘0</kbd> zooms to the selection.</li>
+        <li>Scroll with two fingers, or hold <kbd>Space</kbd> and drag.</li>
+        <li><strong>View</strong> menu: rulers (<kbd>⌘R</kbd>), grid (<kbd>⌘'</kbd>), snap to grid (<kbd>⇧⌘'</kbd>), smart guides (<kbd>⌘U</kbd>) and guides (<kbd>⌘;</kbd>). Drag from a ruler to make a guide; drag it back to remove it. Hold <kbd>⌘</kbd> while dragging to place things freely.</li>
+      </ul>
+
+      <h2 id="tools">4. Editing tools</h2>
+      <table>
+        <tr><th>Tool</th><th>Key</th><th>How it works</th></tr>
+        <tr><td>Select</td><td><kbd>V</kbd></td><td>Click to select, <kbd>⇧</kbd>-click to add. Drag to move (<kbd>⇧</kbd> keeps to one direction, <kbd>⌥</kbd> drags a copy). Use the handles to resize (<kbd>⇧</kbd> keeps proportions, <kbd>⌥</kbd> from the centre) or rotate (<kbd>⇧</kbd> snaps to 15°). Double-click a path to edit its anchors, or text to retype it.</td></tr>
+        <tr><td>Drag to select</td><td><kbd>M</kbd></td><td>Always draws a selection box, even starting on a shape. <kbd>⇧</kbd> adds, <kbd>⌥</kbd> removes.</td></tr>
+        <tr><td>Edit anchors</td><td><kbd>A</kbd></td><td>Drag anchors and their handles (<kbd>⌥</kbd> moves one handle alone), or drag the outline to bend it. Double-click an anchor to switch it between corner and smooth; double-click the outline to add one. <kbd>⌫</kbd> deletes selected anchors.</td></tr>
+        <tr><td>Pen</td><td><kbd>P</kbd></td><td>Click for corners, drag for curves. Click the first anchor to close the shape; double-click, <kbd>Return</kbd> or <kbd>Esc</kbd> to finish an open line.</td></tr>
+        <tr><td>Text</td><td><kbd>T</kbd></td><td>Click to type. <kbd>Return</kbd> finishes, <kbd>⇧Return</kbd> adds a line, <kbd>Esc</kbd> cancels. Text stays editable until you reshape, warp or offset it.</td></tr>
+        <tr><td>Rectangle, Ellipse</td><td><kbd>R</kbd>, <kbd>O</kbd></td><td>Drag to draw. <kbd>⇧</kbd> makes a square or circle, <kbd>⌥</kbd> draws from the centre.</td></tr>
+        <tr><td>Pick fill colour</td><td><kbd>I</kbd></td><td>Click a shape to take its fill colour for new shapes, and give it to anything already selected.</td></tr>
+        <tr><td>Pan</td><td><kbd>H</kbd></td><td>Drag to move around the canvas.</td></tr>
+      </table>
+      <p>Arrow keys nudge the selection 1 px (10 px with <kbd>⇧</kbd>). <kbd>Esc</kbd> steps back: first anchors, then the selection, then to the Select tool. Copying puts SVG on the clipboard, so you can paste shapes into other design apps, and SVG copied from them pastes in as shapes.</p>
+      <p>The <strong>Select</strong> menu can pick everything with the same fill or stroke colour, or everything on a layer. The <strong>Object</strong> menu has duplicate, flip, rotate, arrange, align, group, clipping masks, combine and simplify.</p>
+
+      <h2 id="design">5. The Design tab</h2>
+      <h3>With nothing selected: the document</h3>
+      <ul>
+        <li><strong>Units</strong>: mm, cm, m, in, ft, yd, px, pt or pc. Inches can show as fractions.</li>
+        <li><strong>W</strong> and <strong>H</strong> accept any unit, such as <code>300mm</code> or <code>3 1/2 in</code>. <strong>Preset size…</strong> offers screen, social and paper sizes. <strong>Scale artwork with the canvas</strong> decides whether resizing scales the artwork or just adds space.</li>
+        <li><strong>Fit to artwork</strong> trims the canvas around the artwork, with a margin.</li>
+        <li><strong>Grid and guides</strong>: spacing, steps, and the grid, snap and guide switches.</li>
+        <li><strong>New shapes</strong>: the fill, stroke and stroke width that new shapes get.</li>
+      </ul>
+      <p>Exports print and cut at the document's size, so set it before exporting for print or a cutter.</p>
+
+      <h3>With a selection</h3>
+      <ul>
+        <li><strong>Shape</strong>: position and size (lock the ratio), flip, rotate 90°, and stacking order.</li>
+        <li><strong>Text</strong>: content, font, style, size, letter spacing, line height and alignment, and <strong>Convert to outlines</strong>.</li>
+        <li><strong>Appearance</strong>: fill (a colour, none, or a linear or radial gradient), stroke and width, line ends, corners, and solid, dashed or dotted lines.</li>
+        <li><strong>Transparency</strong>: overall, fill and stroke opacity, and blend modes such as Multiply and Screen.</li>
+        <li><strong>Align</strong>: align to each other, or to the canvas for a single shape; distribute three or more.</li>
+        <li><strong>Combine</strong>: Unite, Minus front, Minus back, Intersect, Exclude and Divide.</li>
+        <li><strong>Path</strong>: <strong>Simplify</strong> (shows anchors before and after; drag back to restore detail), Smooth, Corners and Outline stroke.</li>
+        <li><strong>Group</strong> and <strong>clipping mask</strong>: name, group, mask, ungroup and release.</li>
+      </ul>
+
+      <h2 id="effects">6. The Effects tab</h2>
+      <ul>
+        <li><strong>Shadow, Highlight, Shade and Extrude</strong> add live effects built from the selection's outline. They follow the object as you move, reshape or retype it; drag a shadow to change its offset. <strong>Expand</strong> turns effects into ordinary shapes.</li>
+        <li><strong>Offset</strong> grows or shrinks outlines by a distance, optionally keeping the original or joining several into one outline. Good for sticker borders.</li>
+        <li><strong>Warp</strong> bends shapes: Bloat, Pucker, Arc, Arch or Bulge, by an amount.</li>
+        <li><strong>Merge colours</strong> folds similar colours together in the selection or the whole document, with a live before and after count.</li>
+        <li><strong>Reference</strong> marks a shape as "it" for the agent, and can keep effects inside it.</li>
+      </ul>
+
+      <h2 id="animate">7. Animation</h2>
+      <p>Select shapes, open the <strong>Animate</strong> tab and choose a preset:</p>
+      <ul>
+        <li><strong>Entrances</strong>: Fade in, Pop in, Slide in, Rise, Spin in, Draw (the outline draws itself).</li>
+        <li><strong>Exits</strong>: Fade out, Pop out, Slide out.</li>
+        <li><strong>Emphasis and loops</strong>: Pulse, Bounce, Float, Spin, Shake, Wiggle, Blink, Heartbeat.</li>
+      </ul>
+      <p>Set <strong>Delay</strong>, <strong>Length</strong>, <strong>Repeat</strong> and, for several shapes, <strong>Stagger</strong>. Play it from the panel or the play bar on the canvas. Animations export as animated SVG, or as Lottie <span class="pro-tag">Pro</span>.</p>
+
+      <h2 id="layers">8. Layers</h2>
+      <p>Each traced colour starts on its own layer. In the <strong>Layers</strong> list you can show, hide, lock, rename (double-click), reorder and add layers, and expand one to see its shapes and groups. Right-click a layer to select its shapes, merge it down or delete it. Locked and hidden layers can't be selected on the canvas.</p>
+
+      <h2 id="agent">9. The agent</h2>
+      <p>The agent (Loom) makes changes you describe in plain words: "remove the background", "make it a two-colour logo", "add a white sticker border", "animate the stars twinkling". It sees your artwork and the source picture, and everything it does can be undone.</p>
+      <ul>
+        <li><strong>Set it up</strong> with <strong>Keys</strong> at the top of the panel: an API key from Anthropic (Claude) or OpenAI, or a model running on your Mac with Ollama (no key needed). Keys can come from your Keychain. Your provider bills you for what you use.</li>
+        <li><strong>Choose the model</strong> from the menu under the message box.</li>
+        <li><strong>Attach a picture</strong> with <strong>+</strong>, or drop it on the panel, to trace it and talk about it.</li>
+        <li><strong>Scripts</strong>: when the agent has done something you like, ask it to "save that as a script", then run it on other pictures from <strong>Scripts</strong>.</li>
+      </ul>
+      <p>Your messages and the artwork go from your Mac straight to the provider you chose; with Ollama they stay on your Mac.</p>
+
+      <h2 id="generate">10. Generate ideas</h2>
+      <p><strong>Generate</strong> in the top bar (<kbd>⌥⌘G</kbd>) asks an image model to draw something you describe, then traces your pick. Choose a <strong>Style</strong> (flat vector, logo, icon, line art, sticker, poster, illustration), a <strong>Shape</strong> and up to four <strong>Variations</strong>. Turn on <strong>Work from the open image</strong> to riff on your picture.</p>
+      <p>It works with Google Gemini or OpenAI image models (your own key), or the agent's model drawing SVG directly, which suits icons and logos.</p>
+
+      <h2 id="save">11. Saving and recovery</h2>
+      <ul>
+        <li><strong>Save</strong> (<kbd>⌘S</kbd>) writes a Curvier project (<code>.curv</code>) with your shapes, layers and a copy of the source picture. After the first save, changes are saved automatically; the status bar shows <strong>All changes saved</strong>. Turn <strong>Autosave</strong> off there if you prefer.</li>
+        <li>Before the first save, Curvier keeps a recovery copy, and brings your work back if the app closes unexpectedly.</li>
+        <li>Click the title in the top bar to rename the document; a saved project's file is renamed too.</li>
+        <li>Undo (<kbd>⌘Z</kbd>) and redo (<kbd>⇧⌘Z</kbd>) go back 60 steps; hover over the buttons to see which step.</li>
+      </ul>
+
+      <h2 id="export">12. Exporting</h2>
+      <p><strong>Export…</strong> (<kbd>⌘E</kbd>) opens the export window. The top bar's <strong>PNG</strong> button saves a PNG in one click.</p>
+      <table>
+        <tr><th>Format</th><th>For</th></tr>
+        <tr><td>SVG</td><td>The web and design tools, with layers and groups kept. Animated SVG when the artwork moves.</td></tr>
+        <tr><td>PNG</td><td>A picture with a transparent background, at 1×, 2× or 4×.</td></tr>
+        <tr><td>PDF <span class="pro-tag">Pro</span></td><td>Printing and print shops, at real size.</td></tr>
+        <tr><td>DXF <span class="pro-tag">Pro</span></td><td>Laser cutters, CNC routers and CAD, in millimetres.</td></tr>
+        <tr><td>Lottie <span class="pro-tag">Pro</span></td><td>Animation for websites, iOS and Android apps.</td></tr>
+        <tr><td>Templates <span class="pro-tag">Pro</span></td><td>Every size an app, site or store asks for, in one folder (below).</td></tr>
+      </table>
+
+      <h3>Cut lines <span class="pro-tag">Pro</span></h3>
+      <p>For SVG, PDF and DXF, <strong>Cut line</strong> adds an outline around the artwork, offset by 0–50 mm, or exports the cut line alone. It's a magenta <code>CutContour</code> layer in SVG (for Cricut, Silhouette and other cutting software), the <code>CutContour</code> spot colour in PDF (for Roland, Mimaki and Summa print-and-cut printers), and a <code>CUT</code> layer in DXF. Set the size in mm or inches.</p>
+
+      <h3>Templates <span class="pro-tag">Pro</span></h3>
+      <ul>
+        <li><strong>Favicon</strong>: favicon.ico, SVG and PNG sizes, a web manifest and the HTML tags.</li>
+        <li><strong>iPhone &amp; iPad</strong>, <strong>Android</strong> and <strong>Mac app icons</strong>, in every size the stores need.</li>
+        <li><strong>iPhone and iPad screens</strong>, and <strong>social and web images</strong> (Open Graph, Instagram, YouTube, X, LinkedIn).</li>
+      </ul>
+      <p>Choose the background, margin and whether to fit the artwork or the whole canvas, check the preview, and <strong>Export to folder…</strong>.</p>
+      <p>After exporting, the status bar offers <strong>Open</strong> and <strong>Show in folder</strong>.</p>
+
+      <h2 id="keys">13. Keyboard shortcuts</h2>
+      <p>The full list is in Curvier under <strong>Help › Keyboard Shortcuts</strong> (<kbd>⌘/</kbd>). The ones you'll use most:</p>
+      <table>
+        <tr><td><kbd>⌘O</kbd></td><td>Open an image</td><td><kbd>⌘S</kbd></td><td>Save</td></tr>
+        <tr><td><kbd>⌘E</kbd></td><td>Export</td><td><kbd>⇧⌘E</kbd></td><td>Export PNG</td></tr>
+        <tr><td><kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd></td><td>Undo / redo</td><td><kbd>⌘D</kbd></td><td>Duplicate</td></tr>
+        <tr><td><kbd>⌘G</kbd> / <kbd>⇧⌘G</kbd></td><td>Group / ungroup</td><td><kbd>⌘7</kbd></td><td>Clipping mask</td></tr>
+        <tr><td><kbd>⌘0</kbd></td><td>Fit to window</td><td><kbd>⌘Y</kbd></td><td>Outlines</td></tr>
+        <tr><td><kbd>⌥⌘1</kbd>–<kbd>4</kbd></td><td>Trace, Design, Effects, Animate</td><td><kbd>⌥⌘L</kbd></td><td>Show or hide the agent</td></tr>
+        <tr><td><kbd>V</kbd> <kbd>A</kbd> <kbd>P</kbd> <kbd>T</kbd></td><td>Select, anchors, pen, text</td><td><kbd>Space</kbd>-drag</td><td>Pan</td></tr>
+      </table>
+
+      <p class="fine">Something unclear or missing? Write to <a href="mailto:support@curvier.app">support@curvier.app</a>.</p>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-links"><a href="guide.html">Guide</a><a href="help.html">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:support@curvier.app">support@curvier.app</a></p>
+    </div>
+  </footer>
+</body>
+</html>
