@@ -205,6 +205,7 @@ section { padding: 110px 0; }
 .price b { font-family: var(--display); font-size: 40px; color: var(--text); letter-spacing: -0.02em; margin-right: 4px; }
 .price span { display: block; font-size: 14px; color: var(--muted); }
 .plan-note { color: var(--muted); }
+.plan-trial { margin: -4px 0 0; font-weight: 600; color: var(--accent, #22d3ee); }
 .plans-fine { text-align: center; max-width: 640px; margin: 26px auto 0; }
 @media (max-width: 760px) { .plans { grid-template-columns: 1fr; } }
 .oss-section { border-top: 1px solid var(--line); }
