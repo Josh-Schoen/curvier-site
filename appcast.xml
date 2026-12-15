@@ -5,6 +5,17 @@
     <link>https://curvier.app/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Curvier 0.1.2</title>
+      <pubDate>Tue, 15 Dec 2026 03:37:08 GMT</pubDate>
+      <sparkle:version>0.1.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>- App icons for iOS, and store and screen images, are now saved without transparency, as the App Store asks.
+- Curvier can share anonymous usage counts, only if you say yes. It asks once, after your first export, and lists exactly what is sent. Change it any time in Help › Usage Counts.
+- Clearer text about where to find Merge colours and animation.</p>]]></description>
+      <enclosure url="https://github.com/Josh-Schoen/curvier-site/releases/download/v0.1.2/Curvier-mac.dmg" type="application/octet-stream" sparkle:edSignature="LctZ7A/edCv9WJzV8CT6ImxAECfslLWDhTMYFVfBpY+dtXVlE1dmuCTeLi+m6aweTxGSPqZwvHT163b1YjFRCg==" length="37075010" />
+    </item>
+    <item>
       <title>Curvier 0.1.1</title>
       <pubDate>Wed, 09 Dec 2026 04:24:09 GMT</pubDate>
       <sparkle:version>0.1.1</sparkle:version>
