@@ -14,7 +14,7 @@
   <meta property="og:image" content="assets/og.jpg">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="site.css?v=2">
+  <link rel="stylesheet" href="site.css?v=3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -358,6 +358,22 @@
       input.addEventListener("input", update);
       update();
     });
+
+    // Mark the link at the top for the section being read.
+    const sections = [...document.querySelectorAll("main section")];
+    const links = [...document.querySelectorAll('.nav nav a[href^="#"]')];
+    const markSection = () => {
+      const line = innerHeight * 0.3;
+      const atEnd = scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+      const here = atEnd ? sections.at(-1) : sections.findLast((s) => s.getBoundingClientRect().top <= line);
+      links.forEach((a) => {
+        if (here?.id && a.hash === "#" + here.id) a.setAttribute("aria-current", "true");
+        else a.removeAttribute("aria-current");
+      });
+    };
+    addEventListener("scroll", markSection, { passive: true });
+    addEventListener("resize", markSection);
+    markSection();
 
     // Screenshot tabs.
     const shots = {

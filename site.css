@@ -71,8 +71,12 @@ p + p { margin-top: 14px; }
 .brand img { border-radius: 8px; }
 .brand:hover { color: var(--text); }
 .nav nav { display: flex; gap: 24px; margin-left: auto; }
-.nav nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
-.nav nav a:hover { color: var(--text); }
+.nav nav a { position: relative; padding: 6px 0; color: var(--muted); text-decoration: none; font-size: 15px; transition: color 0.15s; }
+.nav nav a:hover, .nav nav a[aria-current] { color: var(--text); }
+/* The section being read, marked by a line as well as colour. */
+.nav nav a::after { content: ""; position: absolute; inset: auto 0 0; height: 2px; border-radius: 2px; background: var(--cyan); transform: scaleX(0); transition: transform 0.2s; }
+.nav nav a[aria-current]::after { transform: none; }
+.nav nav a:active { color: var(--cyan); }
 
 /* Hero */
 .hero { position: relative; padding: 72px 0 40px; overflow: hidden; isolation: isolate; }
@@ -233,6 +237,7 @@ section { padding: 110px 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .nav nav a::after { transition: none; }
   .btn { transition: none; }
   .hero-mark img { animation: none; }
 }

@@ -6,14 +6,14 @@
   <title>Privacy — Curvier</title>
   <meta name="theme-color" content="#0b0d1a">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css?v=2">
+  <link rel="stylesheet" href="site.css?v=3">
 </head>
 <body>
   <main class="doc">
     <div class="wrap">
       <a class="doc-top brand" href="/"><img src="assets/icon.svg" alt="" width="28" height="28"><span>Curvier</span></a>
       <h1>Privacy</h1>
-      <p class="fine">Last updated 9 December 2026</p>
+      <p class="fine">Last updated 14 December 2026</p>
       <p>Curvier is a Mac app made by Josh Schoen ("we"). It does its work on your Mac. This page says what little leaves it, who handles it and why.</p>
 
       <h2>What stays on your Mac</h2>
@@ -32,14 +32,29 @@
         <li><strong>Stripe</strong> sells Curvier Pro as merchant of record, through its Link checkout. It collects your payment details, name and billing address (needed for sales tax), sends your receipts and keeps payment records as the law requires; see <a href="https://stripe.com/privacy">Stripe's privacy policy</a>. We never see your card details.</li>
         <li><strong>Google</strong> or <strong>GitHub</strong>, if you choose to sign in with one.</li>
         <li><strong>Resend</strong> sends sign-in codes by email.</li>
-        <li><strong>GitHub</strong> and <strong>Cloudflare</strong> serve this website, the downloads and the update feed. Like any web server, they see your IP address when you visit or Curvier checks for updates. We don't use analytics or tracking cookies on this site.</li>
+        <li><strong>GitHub</strong> and <strong>Cloudflare</strong> serve this website, the downloads and the update feed. Like any web server, they see your IP address when you visit or Curvier checks for updates.</li>
+        <li><strong>Cloudflare Web Analytics</strong> counts visits to this website: the page, the site that linked to it, the country, and the kind of browser and device. It sets no cookies and doesn't follow you to other sites. There are no tracking cookies here.</li>
       </ul>
 
-      <h2>The AI agent</h2>
-      <p>When you use the agent, your messages and the artwork you're working on go from your Mac directly to the provider whose key you added (Anthropic or OpenAI), under that provider's terms. With Ollama they stay on your Mac. We don't see them.</p>
+      <h2>The AI agent and Generate</h2>
+      <p>When you use the agent, your messages and the artwork you're working on go from your Mac directly to the provider you chose and whose key you added (Anthropic or OpenAI), under that provider's terms. With Ollama they stay on your Mac.</p>
+      <p>When you use Generate, your description, and your open image if you ask it to work from that, go the same way to the provider you chose to draw it: Google Gemini, OpenAI, or the agent's provider. If you give the address of another server, they go there instead. We don't see any of this.</p>
 
       <h2>What Curvier sends on its own</h2>
-      <p>A daily update check to curvier.app, which shares your IP address and the app version, and, if you're signed in, a subscription check to our server. There's no analytics or crash reporting.</p>
+      <p>A daily update check to curvier.app, which shares your IP address and the app version, and, if you're signed in, a subscription check to our server. Nothing else, unless you choose to share usage counts. There's no crash reporting.</p>
+
+      <h2 id="usage">Usage counts, if you choose to share them</h2>
+      <p>After your first export, Curvier asks whether you'd like to share anonymous usage counts, to help us decide what to work on. This is off unless you say yes, and you can change it any time in <strong>Help › Usage Counts…</strong> If you share them, Curvier sends these to our server at Supabase once a day:</p>
+      <ul>
+        <li>how many images you traced, and which presets you picked;</li>
+        <li>how many exports you made, by format;</li>
+        <li>how often you reached a Pro feature without having Pro;</li>
+        <li>how often you used the agent and Generate, and with which provider;</li>
+        <li>how many errors there were, by type only;</li>
+        <li>your Curvier and macOS versions, and whether you have Pro;</li>
+        <li>whether it's your first report that week or month.</li>
+      </ul>
+      <p>They never include your images, file names, text, messages to the agent, keys, email or account. A report carries no ID, and we keep only the day it arrived, so we can't tell which person or Mac it came from. Like any web server, Supabase's sees your IP address when a report arrives and may hold it in short-lived server logs; we don't store it with the report. Because reports aren't linked to you, we can't look yours up or delete them later. Turning sharing off stops new ones and discards any counts not yet sent.</p>
 
       <h2>Keeping and deleting</h2>
       <p>We keep your account until you delete it. Delete it any time from <strong>Help › Curvier Account… › Delete account…</strong>, or by writing to us; that removes it from our server and ends any subscription. Stripe keeps its payment records as tax law requires.</p>
